@@ -4,6 +4,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/JS/native-multicore/&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20JavaScript)
 * [Discussion](http://forums.puremvc.org/index.php?board=95.0)
 * [Demo: ReverseText](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
+* [Demo: BoxSplash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
 
 ## Status
 Production
