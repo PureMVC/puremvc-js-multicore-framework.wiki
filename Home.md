@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: BoxSplash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
 
 ## Status
-Production
+Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [JavaScript](http://www.w3.org/wiki/Javascript)
