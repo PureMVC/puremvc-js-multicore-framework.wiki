@@ -12,7 +12,7 @@ Unit Tests are included in this repository.
 * [Demo: BoxSplash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
 
 ## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/version.txt)
+Production - [Version 1.0.1](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
