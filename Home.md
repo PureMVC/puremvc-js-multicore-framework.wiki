@@ -10,6 +10,7 @@ Unit Tests are included in this repository.
 ## Demos
 * [Demo: ReverseText](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
 * [Demo: BoxSplash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
+* [Demo: TodoMVC](https://github.com/PureMVC/puremvc-js-demo-todomvc/wiki)
 
 ## Status
 Production - [Version 1.0.1](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/version.txt)
