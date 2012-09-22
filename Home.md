@@ -8,8 +8,9 @@ Unit Tests are included in this repository.
 * [Overview Presentation](http://puremvc.tv/#P002)
 
 ## Demos
-* [Demo: ReverseText](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
-* [Demo: BoxSplash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
+* [Demo: Employee Admin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/wiki)
+* [Demo: Reverse Text](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
+* [Demo: Box Splash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
 * [Demo: TodoMVC](https://github.com/PureMVC/puremvc-js-demo-todomvc/wiki)
 
 ## Status
