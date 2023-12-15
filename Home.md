@@ -22,13 +22,15 @@ Unit Tests are included in this repository.
 * [Demo: Lockable Door](https://github.com/PureMVC/puremvc-js-demo-lockabledoor/wiki)
 
 ## Status
-Production - [Version 1.0.1](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/VERSION)
+Production - [Version 2.0.0](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
 * [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
+* [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
+* [Node.js](https://en.wikipedia.org/wiki/Node.js)
 
 ## License
-* PureMVC MultiCore Framework for Javascript (Ported) - Copyright © 2011-2012 David Foley, Frédéric Saunier, Alain Duchesneau 
+* PureMVC MultiCore Framework for JavaScript - Copyright © 2023 [Saad Shams](https://www.linkedin.com/in/muizz/), [David Foley](https://github.com/objectkit)
 * PureMVC - Copyright © 2006-2012 Futurescale, Inc.
 * All rights reserved.
 
