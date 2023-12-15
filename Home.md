@@ -2,13 +2,10 @@
 
 PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is a JavaScript port of the [AS3 reference implementation of the MultiCore Version](https://github.com/PureMVC/puremvc-as3-multicore-framework/wiki). It supports [modular programming](http://en.wikipedia.org/wiki/Modular_programming) through the use of [Multiton](http://en.wikipedia.org/wiki/Multiton) Core actors.
 
-This port contains additional functionality not found in other ports - lightweight JavaScript class-emulation. See puremvc.define() and puremvc.declare() in the documentation for more info. Use of this functionality is entirely optional; you may write classes using the class-emulation provided by other frameworks, if you prefer.
-
 Unit Tests are included in this repository.
 
-* [API Docs](http://puremvc.org/pages/docs/JS/native-multicore/)
-* [Discussion](http://forums.puremvc.org/index.php?board=95.0)
-* [Overview Presentation](http://puremvc.tv/#P002)
+* [API Docs](https://puremvc.org/pages/docs/JS/es/)
+* [Legacy Implementation](https://github.com/PureMVC/puremvc-js-multicore-framework/tree/1.0.1)
 
 ## Utilities (Legacy Version)
 * [Utility: State Machine](https://github.com/PureMVC/puremvc-js-util-statemachine/wiki)
