@@ -10,10 +10,10 @@ Unit Tests are included in this repository.
 * [Discussion](http://forums.puremvc.org/index.php?board=95.0)
 * [Overview Presentation](http://puremvc.tv/#P002)
 
-## Utilities
+## Utilities (Legacy Version)
 * [Utility: State Machine](https://github.com/PureMVC/puremvc-js-util-statemachine/wiki)
 
-## Demos
+## Demos (Legacy Version)
 * [Demo: Employee Admin Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/wiki)
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/wiki)
 * [Demo: Reverse Text](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
