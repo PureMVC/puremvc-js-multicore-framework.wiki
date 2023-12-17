@@ -7,11 +7,14 @@ Unit Tests are included in this repository.
 * [API Docs](https://puremvc.org/pages/docs/JS/es/)
 * [Legacy Implementation](https://github.com/PureMVC/puremvc-js-multicore-framework/tree/1.0.1)
 
-## Utilities (Legacy Version)
+### Demos (ECMA JS)
+[Demo: Employee Admin Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/wiki)
+
+### Utilities (Classic JS - Legacy Version)
 * [Utility: State Machine](https://github.com/PureMVC/puremvc-js-util-statemachine/wiki)
 
-## Demos (Legacy Version)
-* [Demo: Employee Admin Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/wiki)
+### Demos (Classic JS - Legacy Version)
+* [Demo: Employee Admin Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/tree/classic)
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/wiki)
 * [Demo: Reverse Text](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
 * [Demo: Box Splash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
