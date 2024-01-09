@@ -1,38 +1,44 @@
 ## [PureMVC](http://puremvc.github.com/) JavaScript MultiCore Framework [![Node.js CI](https://github.com/PureMVC/puremvc-js-multicore-framework/actions/workflows/node.js.yml/badge.svg)](https://github.com/PureMVC/puremvc-js-multicore-framework/actions/workflows/node.js.yml)
 
-PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is a JavaScript port of the [AS3 reference implementation of the MultiCore Version](https://github.com/PureMVC/puremvc-as3-multicore-framework/wiki). It supports [modular programming](http://en.wikipedia.org/wiki/Modular_programming) through the use of [Multiton](http://en.wikipedia.org/wiki/Multiton) Core actors.
-
-Unit Tests are included in this repository.
+PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. It supports [modular programming](http://en.wikipedia.org/wiki/Modular_programming) through the use of [Multiton](http://en.wikipedia.org/wiki/Multiton) Core actors instead of the [Singletons](http://en.wikipedia.org/wiki/Singleton_pattern).
 
 * [API Docs](https://puremvc.org/pages/docs/JS/es/)
 * [Legacy Implementation](https://github.com/PureMVC/puremvc-js-multicore-framework/tree/1.0.1)
 
-### Demos (ECMA JS)
-* [Frontned Demo: EmployeeAdmin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/wiki)
-* [Backend Demo: Employee Admin NodeJS Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/wiki)
-
-### Utilities (Classic JS - Legacy Version)
-* [Utility: State Machine](https://github.com/PureMVC/puremvc-js-util-statemachine/wiki)
-
-### Demos (Classic JS - Legacy Version)
-* [Demo: Employee Admin Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/tree/classic)
-* [Demo: Employee Admin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/wiki)
-* [Demo: Reverse Text](https://github.com/PureMVC/puremvc-js-demo-reversetext/wiki)
-* [Demo: Box Splash](https://github.com/PureMVC/puremvc-js-demo-boxsplash/wiki)
-* [Demo: TodoMVC](https://github.com/PureMVC/puremvc-js-demo-todomvc/wiki)
-* [Demo: Lockable Door](https://github.com/PureMVC/puremvc-js-demo-lockabledoor/wiki)
-
-## Status
-Production - [Version 2.0.0](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/VERSION)
+## Demos
+* [Frontend Demo: EmployeeAdmin](https://github.com/PureMVC/puremvc-js-demo-employeeadmin)
+* [Backend Demo: Employee Admin NodeJS Microservice](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin)
 
 ## Platforms / Technologies
-* [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
+* [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
 * [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
 * [Node.js](https://en.wikipedia.org/wiki/Node.js)
 
+## Status
+Production - [Version 2.0](https://github.com/PureMVC/puremvc-js-multicore-framework/blob/master/VERSION)
+
+#### Documentation
+- https://jsdoc.app/about-commandline.html
+
+#### Testing
+- https://mochajs.org/
+- https://sinonjs.org/
+- [Nightwatch configuration example](https://gist.github.com/rebers/b640b1663c98d4436ecabb06270ff091)
+
+### Project management
+- https://stackabuse.com/the-ultimate-guide-to-configuring-npm/
+- https://stackabuse.com/the-ultimate-guide-to-configuring-npm/
+- https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm
+- https://nodesource.com/blog/configuring-your-npmrc-for-an-optimal-node-js-environment
+- https://www.freecodecamp.org/news/10-npm-tricks-that-will-make-you-a-pro-a945982afb25/
+- https://flaviocopes.com/package-json/
+- https://www.toptal.com/javascript/a-guide-to-npm-the-node-package-manager
+- https://github.com/lorenwest/node-config
+- https://docs.npmjs.com/package-name-guidelines
+
 ## License
 * PureMVC MultiCore Framework for JavaScript - Copyright © 2023 [Saad Shams](https://www.linkedin.com/in/muizz/), [David Foley](https://github.com/objectkit)
-* PureMVC - Copyright © 2006-2012 Futurescale, Inc.
+* PureMVC - Copyright © 2023 [Futurescale, Inc.](http://futurescale.com/)
 * All rights reserved.
 
 * Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
